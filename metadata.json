@@ -1,0 +1,6 @@
+{
+  "name": "CareerLift",
+  "description": "AI-powered career development platform helping college students turn scattered learning resources into structured roadmaps, practical skills, projects, and opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
